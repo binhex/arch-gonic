@@ -116,8 +116,8 @@ env_vars=(
 	"GONIC_MUSIC_PATH::true:false"
 	"GONIC_PODCAST_PATH::true:false"
 	"GONIC_PLAYLISTS_PATH::true:false"
-	"GONIC_CACHE_PATH::true:false"
-	"GONIC_DB_PATH::true:false"
+	"GONIC_CACHE_PATH:/config/gonic/cache:false:false"
+	"GONIC_DB_PATH:/config/gonic/db/gonic.db:false:false"
 
 	# web interface
 	"GONIC_LISTEN_ADDR::false:false"

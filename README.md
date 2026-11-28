@@ -110,6 +110,10 @@ for the user you want to run the container as:-
 id <username>
 ```
 
+`GONIC_MUSIC_PATH`, `GONIC_PODCAST_PATH` and `GONIC_PLAYLISTS_PATH` must be
+supplied or the container exits. `GONIC_CACHE_PATH` and `GONIC_DB_PATH` default
+to `/config/gonic/cache` and `/config/gonic/db/gonic.db`.
+
 ___
 If you appreciate my work, then please consider buying me a beer  :D
 
