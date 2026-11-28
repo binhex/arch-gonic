@@ -109,15 +109,15 @@ source utils.sh
 # format: "VAR_NAME:DEFAULT_VALUE:REQUIRED:MASK"
 # note: - a default value must not contain a colon, it is the field separator
 #       - an empty default means the app default is used, gonic ignores empty env vars
-#       - required variables must be supplied, the container exits if not, so the default is not used
+#       - required variables must be supplied, the container exits if not, so leave the default empty
 #       - the paths under /config/gonic are created by run/nobody/start.sh
 env_vars=(
 	# paths
-	"GONIC_MUSIC_PATH:/config/gonic/music:true:false"
-	"GONIC_PODCAST_PATH:/config/gonic/podcasts:true:false"
-	"GONIC_PLAYLISTS_PATH:/config/gonic/playlists:true:false"
-	"GONIC_CACHE_PATH:/config/gonic/cache:true:false"
-	"GONIC_DB_PATH:/config/gonic/db/gonic.db:true:false"
+	"GONIC_MUSIC_PATH::true:false"
+	"GONIC_PODCAST_PATH::true:false"
+	"GONIC_PLAYLISTS_PATH::true:false"
+	"GONIC_CACHE_PATH::true:false"
+	"GONIC_DB_PATH::true:false"
 
 	# web interface
 	"GONIC_LISTEN_ADDR::false:false"
